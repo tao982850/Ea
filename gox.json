@@ -1,0 +1,10 @@
+{
+ "pvideo-arm64-v8a": "https://gitee.com/jngtao/ea/raw/master/pvideo/pvideo-arm64-v8a_1107.zip",
+ "pvideo-arm64-v8a.md5": "69f1e628ce79b128299fb5a84c53ae05",
+ "pvideo-armeabi-v7a": "https://gitee.com/jngtao/ea/raw/master/pvideo/pvideo-armeabi-v7a_1107.zip",
+ "pvideo-armeabi-v7a.md5": "6afed3f3267a9f17a2b126b55864b914",
+ "pvideo-x86": "https://gitee.com/jngtao/ea/raw/master/pvideo/pvideo-x86_1107.zip",
+ "pvideo-x86.md5": "adf1d5426e2e71e623326babdaa24159",
+ "pvideo-x86_64": "https://gitee.com/jngtao/ea/raw/master/pvideo/pvideo-x86_64_1107.zip",
+ "pvideo-x86_64.md5": "4a03253a8838a307bd61fa83f2801e6e"
+}
