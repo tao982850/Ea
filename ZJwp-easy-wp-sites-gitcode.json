@@ -1,5 +1,5 @@
 {
- "spider": "https://gitee.com/jngtao/ea/raw/master/easy12.22-wp-sites-gitcode.jar;md5;b526d4be24b0eb9d2f2928b6a65f82d6",
+ "spider": "./easy12.22-wp-sites-gitcode.jar;md5;b526d4be24b0eb9d2f2928b6a65f82d6",
  "logo": "",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
