@@ -1,5 +1,5 @@
 {
- "spider": "./jar/easy12.22-wp-sites-zjxs-jsd.jar;md5;b31071e91ffd6f373a0634c6225c1ee9",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/tao982850/Ea/master/easy12.22-wp-sites-zjxs-jsd.jar;md5;b31071e91ffd6f373a0634c6225c1ee9",
  "logo": "",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
