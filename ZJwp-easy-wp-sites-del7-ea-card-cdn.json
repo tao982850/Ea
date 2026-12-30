@@ -613,36 +613,6 @@
    "timeout": 60
   },
   {
-   "key": "瓜子",
-   "name": "瓜子",
-   "type": 3,
-   "api": "./py/%E7%93%9C%E5%AD%90.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60
-  },
-  {
-   "key": "瓜子APP",
-   "name": "瓜子APP",
-   "type": 3,
-   "api": "./py/%E7%93%9C%E5%AD%90APP.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60
-  },
-  {
-   "key": "瓜子影视修复",
-   "name": "瓜子影视修复",
-   "type": 3,
-   "api": "./py/%E7%93%9C%E5%AD%90%E5%BD%B1%E8%A7%86%E4%BF%AE%E5%A4%8D.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60
-  },
-  {
    "key": "秒看4K",
    "name": "秒看4K",
    "type": 3,
@@ -683,16 +653,6 @@
    "timeout": 60
   },
   {
-   "key": "茶杯狐",
-   "name": "茶杯狐",
-   "type": 3,
-   "api": "./py/%E8%8C%B6%E6%9D%AF%E7%8B%90.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60
-  },
-  {
    "key": "裤佬全家桶修复版",
    "name": "裤佬全家桶修复版",
    "type": 3,
@@ -707,16 +667,6 @@
    "name": "西瓜TV",
    "type": 3,
    "api": "./py/%E8%A5%BF%E7%93%9CTV.py",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "timeout": 60
-  },
-  {
-   "key": "跳验证枫叶",
-   "name": "跳验证枫叶",
-   "type": 3,
-   "api": "./py/%E8%B7%B3%E9%AA%8C%E8%AF%81%E6%9E%AB%E5%8F%B6.py",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
